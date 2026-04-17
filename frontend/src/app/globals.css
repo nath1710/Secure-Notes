@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #8899ff;
+  --color-secondary: #ddd9ff;
+  --color-background: #f9f5ff;
+  --color-text: #2C2A51;
+  --second-color-text: #4052B6;
+  --color-accent: #22d3ee;
+  --secondary-container: #ffc4b3;
+  --on-secondary-container: #802b0d;
+  --primary: #4052b6;
+  --primary-container: #8899ff;
+  --on-surface: #2c2a51;
+  --surface-container: #e9e5ff;
+  --surface-container-low: #f3eeff;
+  --surface-container-high: #e3dfff;
+  --input-container-bg:#dddeff;
+
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.25rem;
+
+  --radius-md: 0.5rem;
+  --spacing-section: 4rem;
+}
+
+@theme inline {
+ --color-primary: var(--primary);
+  --color-primary-container: var(--primary-container);
+  --color-bg: var(--color-background);
+  --color-text: var(--color-text);
+  --color-secondary-container: var(--secondary-container);
+  --color-on-secondary-container: var(--on-secondary-container);
+  --color-on-surface: var(--on-surface);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container-high: var(--surface-container-high);
+  --input-container-bg: var(--input-container-bg);
+  --tracking-1: 0.30em;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-primary);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-jakarta);
+}
